@@ -7,12 +7,10 @@
 <meta name="description" content="Jimmy Majumder — Sr. Robotics Engineer III at QibiTech Inc. Japan, MEXT Scholar at Kyutech, Founder of BARRC, Ex-NASA & Ex-UNDP collaborator. 13 publications in AI, robotics, and autonomous systems." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
-<div class="progress-bar" id="progressBar"></div>
 
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
@@ -25,7 +23,7 @@
       <a href="#certificates">Certificates</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -34,17 +32,12 @@
 <main>
   <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="orb orb-1"></div>
-      <div class="orb orb-2"></div>
-      <div class="grid-overlay"></div>
-    </div>
     <div class="container hero-inner">
-      <h1 class="reveal">
-        Jimmy <span class="text-gradient">Majumder</span>
+      <h1>
+        Jimmy Majumder
       </h1>
-      <p class="hero-role reveal" id="typewriter"></p>
-      <p class="hero-lede reveal">
+      <p class="hero-role">Sr. Robotics Engineer III, QibiTech Inc., Japan</p>
+      <p class="hero-lede">
         I am a former NASA researcher, as well as a roboticist, researcher, and entrepreneur.
         Currently, I work as a Senior Robotics Engineer at QibiTech Inc. in Tokyo, Japan. My research
         interests include Human Intelligence Systems (HIS), Robotics, Mechatronics, Computer Vision,
@@ -52,11 +45,11 @@
         Healthcare Robotics, space robotics, and agricultural robotics. I also maintain a growing
         interest in business strategy and technology consultancy.
       </p>
-      <div class="robotics-card reveal">
+      <div class="robotics-card">
         <img src="assets/profile/roboticist-card.jpg" alt="Jimmy Majumder — A Roboticist. Field: Robotics, ML-AI, and Computer Vision. Domain: Service & Factory Robotics, Health Care Robotics, Space Robotics & Agro-Robotics. Colab: R&D, Innovation, Startup, Business, Consulting." loading="lazy" />
       </div>
-      <p class="eyebrow reveal">Ex-NASA 🇺🇸 | Ex-UNDP 🇧🇩 | Sr. Robotics Engineer – QibiTech 🇯🇵 | Venture &amp; Innovation Strategist – Google for Startups 🇯🇵 | Entrepreneur 🌍 | Global Business Excellence Award 2019 🌍 | Space Excellence Award Winner 2022 🌍</p>
-      <div class="hero-actions reveal">
+      <p class="eyebrow">Ex-NASA 🇺🇸 | Ex-UNDP 🇧🇩 | Sr. Robotics Engineer – QibiTech 🇯🇵 | Venture &amp; Innovation Strategist – Google for Startups 🇯🇵 | Entrepreneur 🌍 | Global Business Excellence Award 2019 🌍 | Space Excellence Award Winner 2022 🌍</p>
+      <div class="hero-actions">
         <a href="mailto:eng.jimmy.majumder@gmail.com?subject=CV%20request" class="btn btn-primary">Request CV</a>
         <a href="https://github.com/engrjimmy" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">GitHub</a>
         <a href="https://www.researchgate.net/profile/Jimmy-Majumder" target="_blank" rel="noopener" class="social-link" aria-label="ResearchGate">ResearchGate</a>
@@ -69,10 +62,10 @@
   <!-- ABOUT -->
   <section class="section" id="about">
     <div class="container">
-      <p class="section-tag reveal">About</p>
-      <h2 class="section-title reveal">Engineering the future, one autonomous system at a time.</h2>
+      <p class="section-tag">About</p>
+      <h2 class="section-title">Engineering the future, one autonomous system at a time.</h2>
       <div class="about-grid">
-        <div class="about-text reveal">
+        <div class="about-text">
           <p>
             I'm Jimmy Majumder, a Bangladeshi robotics engineer and researcher currently based in Japan.
             I completed my undergraduate degree in Mechatronics Engineering at the World University of
@@ -108,7 +101,7 @@
             <a href="https://barrc-bd.com/" target="_blank" rel="noopener" class="link-arrow">Visit BARRC →</a>
           </div>
         </div>
-        <div class="about-card reveal">
+        <div class="about-card">
           <h3>Quick Facts</h3>
           <ul class="fact-list">
             <li><span>🤖</span> Sr. Robotics Engineer III — QibiTech Inc., Tokyo, Japan</li>
@@ -132,49 +125,49 @@
   <!-- NEWS / PRESS -->
   <section class="section" id="news">
     <div class="container">
-      <p class="section-tag reveal">Recent News</p>
-      <h2 class="section-title reveal">Press, demonstrations &amp; milestones.</h2>
+      <p class="section-tag">Recent News</p>
+      <h2 class="section-title">Press, demonstrations &amp; milestones.</h2>
       <ul class="news-list">
-        <li class="reveal">
+        <li>
           <span class="news-date">Aug 2025 — Present</span>
           <p><strong>AMR fleet deployment: Kachaka × HATS × Kawasaki Cloud.</strong> Multi-client autonomous mobile robot fleet integration with Kawasaki Heavy Industries.</p>
           <a href="https://prtimes.jp/main/html/rd/p/000000023.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES release →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Dec 2024 — Jul 2025</span>
           <p><strong>Kachaka fleet robot deployment at TUMS Hospital</strong> for autonomous indoor logistics and delivery support.</p>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">May 2024 — Aug 2024</span>
           <p><strong>Led internal AI product development</strong> at QibiTech alongside the Chief Product Officer.</p>
           <a href="https://note.com/qibitech/n/n9aae2902fa5c" target="_blank" rel="noopener" class="link-arrow">Read on note.com →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Oct 2023 — May 2024</span>
           <p><strong>Pick &amp; place logistics automation</strong> deployed with Yahataneji using AI-guided robotic manipulation.</p>
           <a href="https://prtimes.jp/main/html/rd/p/000000024.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES release →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Oct 2023 — Mar 2024</span>
           <p><strong>HATS Carry autonomous delivery robot</strong> piloted in partnership with Japan Post.</p>
           <a href="https://prtimes.jp/main/html/rd/p/000000009.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES release →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Mar 2023 — Oct 2023</span>
           <p><strong>Cleaning service robot demonstration</strong> — autonomous toilet &amp; table cleaning with Kawasaki Heavy Industries.</p>
           <a href="https://www.youtube.com/watch?v=IpdkXLmuR6Y" target="_blank" rel="noopener" class="link-arrow">Watch demo →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Dec 2022 — Mar 2023</span>
           <p><strong>Elevator door operation via humanoid AMR</strong> — joint project with NEDO and Kawasaki Heavy Industries.</p>
           <a href="https://prtimes.jp/main/html/rd/p/000000015.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES release →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Oct 2022 — Dec 2022</span>
           <p><strong>Vision-based robot manipulation</strong> using the HATS platform, in collaboration with RIKEN researchers.</p>
           <a href="https://prtimes.jp/main/html/rd/p/000000008.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES release →</a>
         </li>
-        <li class="reveal">
+        <li>
           <span class="news-date">Sep 2022</span>
           <p><strong>Excellent Thesis Presentation Award</strong>, Kyushu Institute of Technology — for the Smart Assistive Robotic Walker research.</p>
         </li>
@@ -185,13 +178,13 @@
   <!-- PROJECTS -->
   <section class="section section-alt" id="projects">
     <div class="container">
-      <p class="section-tag reveal">Selected Work</p>
-      <h2 class="section-title reveal">Projects &amp; deployments.</h2>
-      <p class="section-sub reveal">A cross-section of industrial robotics deployments, academic research, and early community-driven innovation — spanning Japan and Bangladesh.</p>
+      <p class="section-tag">Selected Work</p>
+      <h2 class="section-title">Projects &amp; deployments.</h2>
+      <p class="section-sub">A cross-section of industrial robotics deployments, academic research, and early community-driven innovation — spanning Japan and Bangladesh.</p>
 
-      <h3 class="projects-group-title reveal">Industrial Robotics — QibiTech Inc., Japan</h3>
+      <h3 class="projects-group-title">Industrial Robotics — QibiTech Inc., Japan</h3>
       <div class="projects-grid">
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-agf-current.jpg" alt="AGF x HATS multi-client deployment" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Aug 2025 — Present</span>
@@ -200,7 +193,7 @@
             <a href="https://www.youtube.com/watch?v=DcazK5hj8JM" target="_blank" rel="noopener" class="link-arrow">Watch demo →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-kawaruba-fleet.jpg" alt="KAWARUBA AMR fleet: Kachaka x HATS x Kawasaki Cloud" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Aug 2025 — Present</span>
@@ -209,7 +202,7 @@
             <a href="https://prtimes.jp/main/html/rd/p/000000023.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-kachaka-hospital.jpg" alt="Kachaka fleet robot at TUMS Hospital" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Dec 2024 — Jul 2025</span>
@@ -217,7 +210,7 @@
             <p>Autonomous indoor logistics and delivery deployment supporting hospital staff workflows.</p>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-pick-place.png" alt="Pick and place logistics automation" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Oct 2023 — May 2024</span>
@@ -226,7 +219,7 @@
             <a href="https://prtimes.jp/main/html/rd/p/000000024.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-hats-carry.png" alt="HATS Carry autonomous delivery robot" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Oct 2023 — Mar 2024</span>
@@ -235,7 +228,7 @@
             <a href="https://prtimes.jp/main/html/rd/p/000000009.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-cleaning-robot.jpg" alt="Cleaning service robot demonstration" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Mar 2023 — Oct 2023</span>
@@ -244,7 +237,7 @@
             <a href="https://www.youtube.com/watch?v=IpdkXLmuR6Y" target="_blank" rel="noopener" class="link-arrow">Watch demo →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-elevator-amr.jpg" alt="Elevator door operation with humanoid AMR" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Dec 2022 — Mar 2023</span>
@@ -253,7 +246,7 @@
             <a href="https://prtimes.jp/main/html/rd/p/000000015.000065626.html" target="_blank" rel="noopener" class="link-arrow">PR TIMES →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-hats-vision.jpg" alt="Vision-based robot manipulation using HATS" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">Oct 2022 — Dec 2022</span>
@@ -264,9 +257,9 @@
         </article>
       </div>
 
-      <h3 class="projects-group-title reveal">Academic Research</h3>
+      <h3 class="projects-group-title">Academic Research</h3>
       <div class="projects-grid">
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-walker-research.jpg" alt="Smart Assistive Robotic Walker system diagram" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">2020 — 2022 · M.Eng., Kyutech</span>
@@ -274,7 +267,7 @@
             <p>Voice-assisted, sensor-fused robotic walker (PPG + insole sensors, HEBI actuators) for elderly mobility support — Shibata Laboratory, Kyushu Institute of Technology.</p>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-hafy-baxter.jpg" alt="Dressing Assistive Robot HAFY project on Baxter dual-arm robot, Shibata Laboratory" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">2020 — 2022 · M.Eng., Kyutech</span>
@@ -282,7 +275,7 @@
             <p>World-first dressing assistive robot research on the Baxter dual-arm platform — Shibata Laboratory, GRRA Program (MEXT).</p>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-sanitation-system.png" alt="Smart Public Sanitation System design render" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">2018 · B.Eng. Thesis, WUB</span>
@@ -292,9 +285,9 @@
         </article>
       </div>
 
-      <h3 class="projects-group-title reveal">Community &amp; Early Innovation — BARRC / WUB</h3>
+      <h3 class="projects-group-title">Community &amp; Early Innovation — BARRC / WUB</h3>
       <div class="projects-grid">
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-blind-stick.jpg" alt="Blind stick robot assistive mobility prototype" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">2014 — 2018 · BARRC</span>
@@ -303,7 +296,7 @@
             <a href="https://barrc-bd.com/" target="_blank" rel="noopener" class="link-arrow">Visit BARRC →</a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card">
           <img src="assets/projects/proj-early-engineering.png" alt="Early engineering projects collage" loading="lazy" />
           <div class="project-body">
             <span class="project-tag">2014 — 2016 · WUB</span>
@@ -318,55 +311,55 @@
   <!-- PUBLICATIONS -->
   <section class="section" id="publications">
     <div class="container">
-      <p class="section-tag reveal">Research Publication — 13 (8 Conference · 4 Journal)</p>
-      <h2 class="section-title reveal">Selected Publications</h2>
+      <p class="section-tag">Research Publication — 13 (8 Conference · 4 Journal)</p>
+      <h2 class="section-title">Selected Publications</h2>
       <ol class="pub-list">
-        <li class="reveal">
+        <li>
           <p class="pub-title">The Study and Development of a Smart Assistive Robotic Walker System for Improved Walking Performances and Health Conditions Monitoring for Persons with Parkinson's</p>
           <p class="pub-meta">J. Majumder, J. N. Victorino, R. A. Duran Jimenez, T. Shibata — RSJ, Tokyo, Japan, Sept. 2022</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">Study on Cloth Perception Through Different Surfaces Using Active Sensing in a Robotic Finger Mechanism</p>
           <p class="pub-meta">R. A. Duran Jimenez, J. Majumder, T. Shibata — RSJ, Tokyo, Japan, Sept. 2022</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">The Study of Development of an Intelligent Smart Robotics Walker for Walking Rehabilitation and Health Monitoring Systems of PD Patients</p>
           <p class="pub-meta">J. Majumder, T. Shibata — Intl. Symposium on Robotics in Industry, Agriculture &amp; Healthcare (ISRIAH), Apr. 2022</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">A Smart Robotics Walker System for Heart Rate Monitoring and Walking Rehabilitation of PD</p>
           <p class="pub-meta">J. Majumder, J. N. Victorino, T. Shibata — JSME ROBOMECH, Sapporo, Japan, June 2022</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">A Study on Gait Cycle Estimation Using an Integrated System of Pneumatic Artificial Muscle Assist Device and Assistive Walker for Parkinson's Disease Patients</p>
           <p class="pub-meta">R. Kawamoto, A. Abdul, J. Majumder, Y. Kurita, T. Shibata — SICE SI, Kagoshima, Japan, Dec. 2021</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">COV-SSDS: Design and Construction of Automatic Social Distancing System to Minimize COVID-19 Infection</p>
           <p class="pub-meta">M. R. Islam, R. Afzal, Asaduzzaman, Ferdib-Al-Islam, J. Majumder — ICAEEE, 2022</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">Design and Construction of Smart Public Sanitation System</p>
           <p class="pub-meta">J. Majumder, A. Khan, A. Islam, E. Haq — Intl. Conf. on Robotics and Artificial Intelligence, Prague, Czech Republic, July 2020</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">Robot Navigation for Blind People Using Multi Sensor</p>
           <p class="pub-meta">J. Majumder, et al. — International Journal of Scientific Engineering Research (IJSER), 2018</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">Stick Robot for Blind People Using Multi-Sensors</p>
           <p class="pub-meta">J. Majumder, et al. — International Journal of Advance Research (IJAR), June 2018</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">Stick Robot for Blind People Using Multi-Sensors</p>
           <p class="pub-meta">M. Jimmy, F. Fedouse, MD. R. Majumder — 204th Intl. Conf. on Science, Engineering &amp; Technology (ICSET), Kyoto, Japan, June 2018</p>
         </li>
-        <li class="reveal">
+        <li>
           <p class="pub-title">Autonomous AI Based Robot Navigation for Smart Fish Catching Process Based on Embedded System</p>
           <p class="pub-meta">J. Majumder, et al. — IEEE ICSET, Dhaka, Bangladesh, Dec. 2017</p>
         </li>
       </ol>
-      <div class="research-cta reveal">
+      <div class="research-cta">
         <a href="mailto:eng.jimmy.majumder@gmail.com?subject=CV%20request" class="link-arrow">Request CV for the complete publication list →</a>
       </div>
     </div>
@@ -375,9 +368,9 @@
   <!-- RESEARCH INTEREST -->
   <section class="section section-alt" id="research">
     <div class="container">
-      <p class="section-tag reveal">Research Interest</p>
-      <h2 class="section-title reveal">Where I focus my work</h2>
-      <ul class="simple-list reveal">
+      <p class="section-tag">Research Interest</p>
+      <h2 class="section-title">Where I focus my work</h2>
+      <ul class="simple-list">
         <li>Artificial Intelligence &amp; Machine Learning</li>
         <li>Computer Vision</li>
         <li>Assistive &amp; Advanced Robotics</li>
@@ -391,9 +384,9 @@
   <!-- CERTIFICATES -->
   <section class="section" id="certificates">
     <div class="container">
-      <p class="section-tag reveal">Certificates</p>
-      <h2 class="section-title reveal">Honors &amp; certifications</h2>
-      <ul class="simple-list reveal">
+      <p class="section-tag">Certificates</p>
+      <h2 class="section-title">Honors &amp; certifications</h2>
+      <ul class="simple-list">
         <li><strong>MEXT Scholarship (2020)</strong> — Japanese Government Graduate Scholarship (Monbukagakusho), Kyushu Institute of Technology</li>
         <li><strong>Excellent Thesis Presentation Award (2022)</strong> — Graduate School of Life Science and Systems Engineering, Kyutech</li>
         <li><strong>NVIDIA Jetson AI Specialist (2021)</strong> — NVIDIA Deep Learning Institute certification</li>
@@ -401,20 +394,20 @@
         <li><strong>Global Business Excellence Award (2019)</strong></li>
         <li><strong>Space Excellence Award (2022)</strong></li>
       </ul>
-      <p class="section-sub reveal" style="margin-top:28px;">Plus 25+ additional honors and 35+ media features, including The Daily Star, Bangladesh Pratidin, and PR TIMES.</p>
+      <p class="section-sub" style="margin-top:28px;">Plus 25+ additional honors and 35+ media features, including The Daily Star, Bangladesh Pratidin, and PR TIMES.</p>
     </div>
   </section>
 
   <!-- ACADEMICS -->
   <section class="section section-alt" id="academics">
     <div class="container">
-      <p class="section-tag reveal">Academics</p>
-      <h2 class="section-title reveal">Education</h2>
-      <ul class="simple-list reveal">
+      <p class="section-tag">Academics</p>
+      <h2 class="section-title">Education</h2>
+      <ul class="simple-list">
         <li><strong>Master of Engineering (M.Eng.), Robotics</strong> — Global Advanced Assistive Robotics (GAAR) Program, Shibata Laboratory, Kyushu Institute of Technology (Kyutech), Kitakyushu, Japan. GCPA 3.62/4.00 (2020–2022).</li>
         <li><strong>Bachelor of Engineering (B.Eng.), Mechatronics Engineering</strong> — World University of Bangladesh (WUB), Dhaka, Bangladesh. GCPA 3.41/4.00 (2014–2018).</li>
       </ul>
-      <div class="hero-actions reveal" style="margin-top:32px;">
+      <div class="hero-actions" style="margin-top:32px;">
         <a href="mailto:eng.jimmy.majumder@gmail.com?subject=CV%20request" class="btn btn-primary">Request CV</a>
       </div>
     </div>
@@ -423,9 +416,9 @@
   <!-- PROFESSIONAL EXPERIENCE -->
   <section class="section" id="experience">
     <div class="container">
-      <p class="section-tag reveal">Career Journey</p>
-      <h2 class="section-title reveal">Professional Experience</h2>
-      <div class="exp-table-wrap reveal">
+      <p class="section-tag">Career Journey</p>
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="exp-table-wrap">
         <table class="exp-table">
           <thead>
             <tr><th>Employer</th><th>Job Title</th><th>Start Date</th><th>End Date</th></tr>
@@ -450,30 +443,30 @@
   <!-- SKILLS -->
   <section class="section section-alt" id="skills">
     <div class="container">
-      <p class="section-tag reveal">Technical Skills</p>
-      <h2 class="section-title reveal">Tools, platforms &amp; frameworks</h2>
+      <p class="section-tag">Technical Skills</p>
+      <h2 class="section-title">Tools, platforms &amp; frameworks</h2>
       <div class="skills-grid">
-        <div class="skill-card reveal">
+        <div class="skill-card">
           <h3>Industrial Robots</h3>
           <p>Baxter, HEBI Arm, UR3, Toyota HSR, Denso Cobotta, KHI Nyokkey Gen 2/3, S-CART, Motoman, Kachaka (20+ platforms)</p>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card">
           <h3>Programming</h3>
           <p>Python, C++, Embedded C/C, Java</p>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card">
           <h3>Robotics Frameworks</h3>
           <p>ROS 1/2, MoveIt, Gazebo, RViz, Unity, VSLAM, GSLAM, JaamSim, SimPy</p>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card">
           <h3>AI &amp; Machine Learning</h3>
           <p>PyTorch, TensorFlow, Keras, OpenCV, NVIDIA CUDA, YOLO, CNN/R-CNN, Fine-Tuning, Hugging Face, Reinforcement Learning</p>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card">
           <h3>Hardware &amp; Sensors</h3>
           <p>Intel RealSense, 3D Vision Camera, Kinect V2, Arduino, NVIDIA Jetson, Raspberry Pi, Industrial Actuators</p>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card">
           <h3>Tools &amp; Infrastructure</h3>
           <p>Docker, MATLAB, Visual Studio, LaTeX, AutoCAD, Vim, Microsoft Azure, Doxygen, PlantUML</p>
         </div>
@@ -484,9 +477,9 @@
   <!-- AFFILIATIONS -->
   <section class="section" id="affiliations">
     <div class="container">
-      <p class="section-tag reveal">Affiliations &amp; Memberships</p>
-      <h2 class="section-title reveal">Organizations I work with</h2>
-      <div class="chip-grid reveal">
+      <p class="section-tag">Affiliations &amp; Memberships</p>
+      <h2 class="section-title">Organizations I work with</h2>
+      <div class="chip-grid">
         <span class="chip">Robotics Society of Japan (RSJ)</span>
         <span class="chip">Japan Society of Mechanical Engineers (JSME)</span>
         <span class="chip">Innovation Forum UK — Bangladesh (IF Bangladesh)</span>
@@ -504,16 +497,16 @@
   <!-- CONTACT -->
   <section class="section contact-section" id="contact">
     <div class="container contact-inner">
-      <p class="section-tag reveal">Get in Touch</p>
-      <h2 class="section-title reveal">Let's build something ambitious together.</h2>
-      <p class="reveal contact-lede">
+      <p class="section-tag">Get in Touch</p>
+      <h2 class="section-title">Let's build something ambitious together.</h2>
+      <p class="contact-lede">
         Open for consultation, collaboration, and innovative robotics solutions — in AI-driven
         automation, autonomous systems, and advanced robotics technologies.
       </p>
-      <div class="contact-actions reveal">
+      <div class="contact-actions">
         <a href="mailto:eng.jimmy.majumder@gmail.com" class="btn btn-primary">eng.jimmy.majumder@gmail.com</a>
       </div>
-      <div class="contact-links reveal">
+      <div class="contact-links">
         <a href="https://www.linkedin.com/in/jimmy-majumder/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://barrc-bd.com/" target="_blank" rel="noopener">BARRC Website</a>
         <a href="mailto:eng.jimmy.majumder@gmail.com?subject=CV%20request">Request CV</a>

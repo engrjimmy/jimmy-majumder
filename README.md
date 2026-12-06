@@ -9,8 +9,8 @@ https://sites.google.com/view/jimmy-majumder/
 ```
 portfolio-site/
 ├── index.html      # All page content/sections
-├── css/style.css   # Dark theme, gradients, responsive layout, animations
-└── js/script.js    # Scroll reveal, typewriter, animated counters, mobile nav
+├── css/style.css   # Palette, responsive layout, and typography
+└── js/script.js    # Mobile navigation and footer year
 ```
 
 ## Preview locally
@@ -26,7 +26,7 @@ python3 -m http.server 8080
   `index.html`) with an `<img>` tag pointing to your real photo for a more
   personal touch.
 - **Colors**: edit the CSS variables at the top of `css/style.css`
-  (`--accent`, `--accent-2`, `--accent-3`, `--gradient`).
+  (`--accent`, `--accent-hover`, and the surface and text colors).
 - **Content**: all copy lives directly in `index.html` — update bio,
   timeline entries, stats, affiliations, and links as needed.
 - **CV requests**: The Request CV links open an email to Jimmy with the subject

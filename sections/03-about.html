@@ -5,21 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #06080f; --surface: #10141f; --border: #232a3d; --text: #e9edf7; --text-dim: #9aa4bd; --accent: #5eead4;
+  --bg: #111b28; --surface: #1a293a; --border: #3c5067; --text: #edf3fa; --text-dim: #bac8d8; --accent: #a6c8ee;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.6; }
-h2, h3 { font-family: 'Sora', sans-serif; letter-spacing: -0.02em; margin: 0; }
+h2, h3 { letter-spacing: -0.02em; margin: 0; }
 p { margin: 0 0 1rem; color: var(--text-dim); }
 a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
 .link-arrow { color: var(--accent); font-weight: 600; }
-.link-arrow:hover { opacity: 0.8; }
+.link-arrow:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .section { padding: 80px 0; }
 .section-tag { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
 .section-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); font-weight: 800; max-width: 700px; margin-bottom: 40px; }
@@ -36,10 +35,10 @@ a { color: inherit; text-decoration: none; }
 <body>
 <section class="section">
   <div class="container">
-    <p class="section-tag reveal">About</p>
-    <h2 class="section-title reveal">Engineering the future, one autonomous system at a time.</h2>
+    <p class="section-tag">About</p>
+    <h2 class="section-title">Engineering the future, one autonomous system at a time.</h2>
     <div class="about-grid">
-      <div class="about-text reveal">
+      <div class="about-text">
         <p>
           I'm Jimmy Majumder, a Bangladeshi robotics engineer and researcher currently based in Japan.
           I completed my undergraduate degree in Mechatronics Engineering at the World University of
@@ -72,7 +71,7 @@ a { color: inherit; text-decoration: none; }
           <a href="https://barrc-bd.com/" target="_blank" rel="noopener" class="link-arrow">Visit BARRC →</a>
         </div>
       </div>
-      <div class="about-card reveal">
+      <div class="about-card">
         <h3>Quick Facts</h3>
         <ul class="fact-list">
           <li><span>🎓</span> MEXT Scholar — Kyutech, Japan</li>
@@ -87,14 +86,5 @@ a { color: inherit; text-decoration: none; }
     </div>
   </div>
 </section>
-<script>
-const revealEls = document.querySelectorAll('.reveal');
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
-  });
-}, { threshold: 0.15 });
-revealEls.forEach(el => revealObserver.observe(el));
-</script>
 </body>
 </html>
