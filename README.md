@@ -29,8 +29,8 @@ python3 -m http.server 8080
   (`--accent`, `--accent-2`, `--accent-3`, `--gradient`).
 - **Content**: all copy lives directly in `index.html` — update bio,
   timeline entries, stats, affiliations, and links as needed.
-- **Links**: CV, project portfolio, and BARRC links currently point to your
-  SlideShare/BARRC URLs — swap in updated URLs any time.
+- **CV requests**: The Request CV links open an email to Jimmy with the subject
+  `CV request`. Share the CV directly with visitors after reviewing their requests.
 
 ## Deploy (free options)
 1. **GitHub Pages** — push this folder to a GitHub repo, enable Pages in
